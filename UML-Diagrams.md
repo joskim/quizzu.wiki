@@ -1,7 +1,7 @@
 # UML Diagrams
 
 ## Activity Diagram
-![Activity Diagram](https://goo.gl/photos/PCqNByopC8wqxfYo6)
+![Activity Diagram](https://github.com/joskim/quizzu/blob/master/Activity%20UML.png)
 
 ## Class Diagram
 ![Class Diagram](https://drive.google.com/file/d/0B7FeQ2qYAiSHSnB5Nl96cWF0c0U/view?usp=sharing)
