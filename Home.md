@@ -12,4 +12,4 @@ We are either going to build a native Android App or use Ionic to build a cross-
 # UML Diagrams
 
 
-# Branching Model
+# [Branching Model](https://github.com/joskim/quizzu/wiki/Branching-Model)
