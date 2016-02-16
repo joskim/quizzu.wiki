@@ -5,10 +5,12 @@ Welcome to the Quizzu Wiki Page! Here you will find useful information about the
 We are working on Sprint 0
 
 # Goals
+We are either going to build a native Android App or use Ionic to build a cross-platform app using HTML+CSS and JavaScript. Research to come.
 
 # [Vision Document](https://docs.google.com/document/d/1EL_qmh4n7q7Tye2Osyqmzd3iQCxCO2uzlcuvaczF7H8/edit?usp=sharing)
 
 # UML Diagrams
+
 
 # Branching Model
 ![Branching Model](http://nvie.com/img/git-model@2x.png)
