@@ -1,5 +1,5 @@
 ---
-Alfredo Cortez
-Richard Isom
-Josh Kim
-Anthony Symkowick
+Alfredo Cortez,
+Richard Isom,
+Josh Kim,
+Anthony Symkowick,
