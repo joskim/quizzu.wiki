@@ -13,4 +13,3 @@ We are either going to build a native Android App or use Ionic to build a cross-
 
 
 # Branching Model
-![Branching Model](http://nvie.com/img/git-model@2x.png)
