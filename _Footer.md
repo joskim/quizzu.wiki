@@ -1,5 +1,2 @@
 ---
-Alfredo Cortez,
-Richard Isom,
-Josh Kim,
-Anthony Symkowick,
+Project founded by Alfredo Cortez, Richard Isom, Josh Kim, and Anthony Symkowick.
