@@ -9,7 +9,7 @@ We are either going to build a native Android App or use Ionic to build a cross-
 
 # [Vision Document](https://docs.google.com/document/d/1EL_qmh4n7q7Tye2Osyqmzd3iQCxCO2uzlcuvaczF7H8/edit?usp=sharing)
 
-# UML Diagrams
+# [UML Diagrams](https://github.com/joskim/quizzu/wiki/UML-Diagrams)
 
 
 # [Branching Model](https://github.com/joskim/quizzu/wiki/Branching-Model)
