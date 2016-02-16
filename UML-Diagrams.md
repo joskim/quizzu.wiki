@@ -1,7 +1,7 @@
 # UML Diagrams
 
 ## Activity Diagram
-![Activity Diagram](https://drive.google.com/file/d/0B7FeQ2qYAiSHRGtuOUJXa3gyZnM/view?usp=sharing)
+![Activity Diagram](https://drive.google.com/file/d/0B7FeQ2qYAiSHRGtuOUJXa3gyZnM/view)
 
 ## Class Diagram
 ![Class Diagram](https://drive.google.com/file/d/0B7FeQ2qYAiSHSnB5Nl96cWF0c0U/view?usp=sharing)
