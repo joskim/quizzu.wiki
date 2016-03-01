@@ -1,5 +1,5 @@
 # Latest Update 
-Set up a slack team, added initial work to Pivotal Tracker
+We started a project in Android Studio, and are just about finished with our Wireframes.
 
 # Introduction
 Welcome to the Quizzu Wiki Page! Here you will find useful information about the project as well as all of the development documents.
