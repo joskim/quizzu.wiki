@@ -15,4 +15,4 @@ We are either going to build a native Android App or use Ionic to build a cross-
 
 ## [Branching Model](https://github.com/joskim/quizzu/wiki/Branching-Model)
 
-## [Wireframes](google.com)
+## [Wireframes](https://github.com/joskim/quizzu/wiki/Wireframes)
