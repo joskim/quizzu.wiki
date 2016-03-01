@@ -7,9 +7,12 @@ Welcome to the Quizzu Wiki Page! Here you will find useful information about the
 # Goals
 We are either going to build a native Android App or use Ionic to build a cross-platform app using HTML+CSS and JavaScript. Research to come.
 
-# [Vision Document](https://docs.google.com/document/d/1EL_qmh4n7q7Tye2Osyqmzd3iQCxCO2uzlcuvaczF7H8/edit?usp=sharing)
+#Files
+## [Vision Document](https://docs.google.com/document/d/1EL_qmh4n7q7Tye2Osyqmzd3iQCxCO2uzlcuvaczF7H8/edit?usp=sharing)
 
-# [UML Diagrams](https://github.com/joskim/quizzu/wiki/UML-Diagrams)
+##[UML Diagrams](https://github.com/joskim/quizzu/wiki/UML-Diagrams)
 
 
-# [Branching Model](https://github.com/joskim/quizzu/wiki/Branching-Model)
+## [Branching Model](https://github.com/joskim/quizzu/wiki/Branching-Model)
+
+## [Wireframes](google.com)
