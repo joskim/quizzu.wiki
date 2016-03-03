@@ -1,3 +1,3 @@
 # These are the initial wireframe mockups for Quizzu.
 
-![](~/Desktop/homescreen.png)
+![](https://github.com/joskim/quizzu/tree/master/wireframing/welcomescreen.png)
